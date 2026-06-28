@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#111827"/>
+  <rect x="84" y="84" width="1032" height="462" rx="34" fill="#1f2937" stroke="#374151" stroke-width="4"/>
+  <text x="126" y="200" fill="#f9fafb" font-family="Arial, sans-serif" font-size="74" font-weight="700">readme-badge-maker</text>
+  <text x="126" y="292" fill="#93c5fd" font-family="Arial, sans-serif" font-size="40">Generate clean README badges in seconds</text>
+  <rect x="126" y="350" width="150" height="38" rx="8" fill="#16a34a"/><text x="146" y="376" fill="white" font-family="monospace" font-size="22">license MIT</text>
+  <rect x="292" y="350" width="106" height="38" rx="8" fill="#2563eb"/><text x="312" y="376" fill="white" font-family="monospace" font-size="22">CI pass</text>
+  <rect x="414" y="350" width="148" height="38" rx="8" fill="#cb3837"/><text x="434" y="376" fill="white" font-family="monospace" font-size="22">npm v0.1.0</text>
+  <text x="126" y="460" fill="#d1d5db" font-family="monospace" font-size="34">npx readme-badge-maker --write-readme</text>
+</svg>

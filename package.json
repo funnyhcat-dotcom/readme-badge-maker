@@ -1,0 +1,21 @@
+{
+  "name": "readme-badge-maker",
+  "version": "0.1.0",
+  "description": "Generate clean Markdown badges for README files in seconds.",
+  "type": "module",
+  "bin": {
+    "readme-badge-maker": "bin/readme-badge-maker.js",
+    "badge-maker": "bin/readme-badge-maker.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --test && node bin/readme-badge-maker.js --help && node bin/readme-badge-maker.js examples/package.json --owner funnyhcat-dotcom --repo readme-badge-maker && node bin/readme-badge-maker.js examples/package.json --format json > /tmp/readme-badge-maker.json && node -e \"JSON.parse(require('fs').readFileSync('/tmp/readme-badge-maker.json','utf8'))\""
+  },
+  "keywords": ["readme", "badges", "markdown", "shields", "cli", "github", "developer-tools"],
+  "author": "funnyhcat-dotcom",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "repository": { "type": "git", "url": "git+https://github.com/funnyhcat-dotcom/readme-badge-maker.git" },
+  "bugs": { "url": "https://github.com/funnyhcat-dotcom/readme-badge-maker/issues" },
+  "homepage": "https://github.com/funnyhcat-dotcom/readme-badge-maker#readme"
+}
